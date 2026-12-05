@@ -2,7 +2,7 @@
 
 **Publisher:** Ushi Development  
 **Privacy and support contact:** ushi.development@gmail.com  
-**Effective date:** 19 November 2026
+**Effective date:** 06 December 2026
 
 This policy explains how Ushi Development handles information in Pong Foundry, the Android game with package name `com.pongfoundry.app`, its official testing builds, and the standalone HTML game where supplied. It also explains what happens when you contact us or visit our policy/support website.
 
