@@ -59,7 +59,7 @@ We cannot remotely retrieve, restore or erase records that exist only on your de
 
 ## 7. Children and families
 
-Pong Foundry is designed for children and adults, including children under 13. The game does not require children to create an account or enter a name, email address or date of birth to play. Custom images and progression remain on the device as described above.
+Pong Foundry is intended for players aged 13 and older. You can play without creating an account or providing your name, email address, or date of birth.
 
 The current Google Play release does not request ads. Where official testing builds request Google test ads, the integration uses child-directed and under-age-of-consent settings for all players and does not configure personalised advertising. Google's components may still process the information described in section 4; these settings do not mean there is no processing.
 
