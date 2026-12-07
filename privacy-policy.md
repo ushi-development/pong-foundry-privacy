@@ -2,7 +2,7 @@
 
 **Publisher:** Ushi Development  
 **Privacy and support contact:** ushi.development@gmail.com  
-**Effective date:** 06 December 2026
+**Effective date:** 7 December 2026
 
 This policy explains how Ushi Development handles information in Pong Foundry, the Android game with package name `com.pongfoundry.app`, its official testing builds, and the standalone HTML game where supplied. It also explains what happens when you contact us or visit our policy/support website.
 
@@ -28,18 +28,19 @@ Android may request Nearby devices or local-network permission, depending on its
 
 ## 4. Google advertising and privacy components
 
-The current Google Play release has banner and rewarded advertising disabled. Some official testing builds display Google demonstration ads. The standalone HTML game does not include the Google advertising SDKs.
+Starting with Android version 4.5.42, Pong Foundry can show Google AdMob banners on the main menu and offline match results. Players can also choose to watch a rewarded ad for an in-game benefit, such as a revive, a rematch or a custom background unlock. The game grants the selected benefit when Google confirms the reward was earned. Official debug builds use Google demonstration ads. The standalone HTML game does not include the Google advertising SDKs or request ads.
 
-The Android app includes Google Mobile Ads and Google's User Messaging Platform (UMP). Google's published SDK disclosures describe processing that can include IP addresses, app and advertising interactions, performance/diagnostic information, and device or account identifiers. An IP address may be used to estimate a general location. The SDK features, device and configuration determine which of these data are processed. Disabling advertising does not establish that no SDK-related processing can occur.
+The Android app uses the Google Mobile Ads SDK to deliver and measure ads, diagnose ad and SDK performance, and help prevent fraud and abuse. Google may receive and process the device's IP address, which can be used to estimate general location, along with app and ad interactions (such as launches, taps and ad views), crash and performance information, and device or account identifiers such as the app set ID or other identifiers available to Google. The information processed depends on the device, SDK settings and which services are used. Google states that data collected by the Mobile Ads SDK is encrypted in transit.
 
-The current integration does not configure personalised advertising, and explicit test-ad requests use child-directed, under-age-of-consent and general-audience settings. The Android manifest does not request advertising-ID or AdServices permissions. These controls do not mean that no device or network information is processed by Google.
+The app requests non-personalised ads, enables Google's restricted data processing setting, and applies general-audience and age-related ad restrictions. The Android release omits the Android Advertising ID and Android AdServices permissions. Google can still process the other information described above. Our ad integration does not send custom images, room codes, match records or saved progression with ad requests. We use Google AdMob as our ad provider.
 
-Our ad integration does not attach your custom background, room code or locally saved progress to ad requests. Google's handling and retention of information are explained in its privacy information:
+The app uses Google's User Messaging Platform (UMP) to check which privacy options apply and whether ad requests are permitted. Google may process information needed to determine and record those choices. If UMP requires an entry point for privacy options, open Options → Help & About → Privacy choices to review or change them. Production ads load only when the app's privacy check permits ad requests.
+
+Google explains its own data collection, use and retention in these resources:
 
 - Google Privacy Policy: https://policies.google.com/privacy
+- How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
 - Google Mobile Ads SDK disclosures: https://developers.google.com/admob/android/privacy/play-data-disclosure
-
-We will update this policy and any applicable in-app information before introducing materially different advertising or data practices.
 
 ## 5. Support enquiries
 
@@ -52,7 +53,7 @@ Email and other service providers may process that correspondence to deliver and
 Local settings, progression and the processed background remain on your device until replaced or removed by you, subject to the operating system/browser's storage management.
 
 - **Remove a background:** open Options → Custom Background → Remove image. This removes the game's processed copy, not the original image.
-- **Reset progression and appearance:** open Options → Reset all progress and confirm. This resets progress, unlocks, appearance and the saved background; language, sound and control preferences are retained.
+- **Reset progression and appearance:** open Options → Progress → Reset all progress and confirm. This resets progress, unlocks, appearance and the saved background; language, sound and control preferences are retained.
 - **Remove all locally saved app data:** use Android Settings → Apps → Pong Foundry → Storage → Clear storage, or uninstall the app. For the HTML game, clear its browser/site data. Repeat this for any separate installation or browser you use.
 
 We cannot remotely retrieve, restore or erase records that exist only on your device. Google and other service providers manage retention of information they process under their own policies and applicable obligations.
@@ -61,7 +62,7 @@ We cannot remotely retrieve, restore or erase records that exist only on your de
 
 Pong Foundry is intended for players aged 13 and older. You can play without creating an account or providing your name, email address, or date of birth.
 
-The current Google Play release does not request ads. Where official testing builds request Google test ads, the integration uses child-directed and under-age-of-consent settings for all players and does not configure personalised advertising. Google's components may still process the information described in section 4; these settings do not mean there is no processing.
+The ad-enabled Android version uses the ad restrictions and privacy checks described in section 4 for all players.
 
 We do not invite children to send personal information in support messages. Parents or guardians should contact us on a child's behalf. If you believe a child has provided personal information to Ushi Development, contact us at ushi.development@gmail.com so we can investigate and take appropriate steps, including deleting information we hold when required.
 
